@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+cdk.out/
+*.js
+*.d.ts
+
+# Keep these JS files
+!jest.config.js
+
+# CDK
+cdk.context.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Claude Code local files
+.local.json
+CLAUDE.local.md
+*.local.*
+
+# Environment files
+.env
+.env.*

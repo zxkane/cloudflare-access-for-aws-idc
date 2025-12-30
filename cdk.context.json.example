@@ -1,0 +1,8 @@
+{
+  "identityStoreId": "d-xxxxxxxxxx",
+  "cloudflareTeamName": "your-team-name",
+  "externalOidcProviderName": "Google",
+  "externalOidcClientId": "your-oidc-client-id",
+  "externalOidcClientSecret": "your-oidc-client-secret",
+  "externalOidcIssuerUrl": "https://accounts.google.com"
+}
