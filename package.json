@@ -5,10 +5,11 @@
   "scripts": {
     "build": "tsc",
     "watch": "tsc -w",
-    "cdk": "cdk",
-    "synth": "cdk synth",
-    "deploy": "cdk deploy",
-    "diff": "cdk diff",
+    "cdk": "npx cdk",
+    "synth": "npx cdk synth",
+    "deploy": "npx cdk deploy",
+    "diff": "npx cdk diff",
+    "destroy": "npx cdk destroy",
     "test": "jest --testPathIgnorePatterns=e2e",
     "test:e2e": "NODE_OPTIONS='--experimental-vm-modules' jest --testPathPattern=e2e --runInBand"
   },

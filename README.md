@@ -51,7 +51,6 @@ This AWS CDK project creates infrastructure that enables Cloudflare Access to ac
 - AWS Account with Identity Center enabled
 - Cloudflare account with Access (Zero Trust)
 - Node.js 18+ and npm
-- AWS CDK CLI (`npm install -g aws-cdk`)
 - AWS CLI configured with appropriate credentials
 
 ## Installation
