@@ -218,6 +218,39 @@ Check CloudWatch Logs for the Pre-Token Generation Lambda. Common issues:
 - Invalid Identity Store ID
 - API rate limiting
 
+### Session Expires After ~24 Hours
+
+By default, Cloudflare Access sessions expire after **24 hours**, requiring users to re-authenticate. This is independent of Cognito token lifetimes.
+
+**Token Lifetimes in This Solution:**
+
+| Component | Token Type | Lifetime |
+|-----------|------------|----------|
+| Cognito | Access Token | 1 hour |
+| Cognito | ID Token | 1 hour |
+| Cognito | Refresh Token | 30 days |
+| Cloudflare Access | Session | 24 hours (default) |
+
+The Cloudflare Access session duration is typically the limiting factor. To extend session duration:
+
+**Global Setting:**
+1. Go to Cloudflare Zero Trust Dashboard
+2. Navigate to **Settings** > **Authentication** > **Session duration**
+3. Select your preferred duration (15 minutes to 1 month)
+
+**Per-Application Setting:**
+1. Go to **Access** > **Applications**
+2. Select your AWS application
+3. Click **Configure**
+4. Adjust **Session Duration** as needed
+
+**Per-Policy Setting:**
+1. Go to **Access** > **Applications** > [Your App] > **Policies**
+2. Select the policy to modify
+3. Adjust **Session Duration** for specific user groups
+
+> **Security Note**: Longer session durations reduce authentication friction but increase risk if a session is compromised. Choose a balance appropriate for your security requirements.
+
 ## Project Structure
 
 ```
