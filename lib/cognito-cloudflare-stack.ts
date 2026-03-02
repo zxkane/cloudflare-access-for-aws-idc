@@ -39,7 +39,7 @@ export class CognitoCloudflareStack extends cdk.Stack {
     const preTokenGenerationFn = new NodejsFunction(this, 'PreTokenGenerationFn', {
       entry: path.join(__dirname, '../lambda/pre-token-generation/index.ts'),
       handler: 'handler',
-      runtime: lambda.Runtime.NODEJS_20_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       timeout: cdk.Duration.seconds(30),
       memorySize: 256,
       tracing: lambda.Tracing.ACTIVE, // Enable X-Ray tracing
