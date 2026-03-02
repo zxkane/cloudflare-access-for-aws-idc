@@ -114,7 +114,7 @@ describe('CognitoCloudflareStack', () => {
       const template = Template.fromStack(stack);
 
       template.hasResourceProperties('AWS::Lambda::Function', {
-        Runtime: 'nodejs20.x',
+        Runtime: 'nodejs24.x',
         Timeout: 30,
         MemorySize: 256,
         Environment: {
